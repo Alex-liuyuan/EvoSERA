@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.pt
+*.pth
+*.npz
+*.npy
+*.nii*
+checkpoints/
+*.env
+*.csv
+!data/*.csv

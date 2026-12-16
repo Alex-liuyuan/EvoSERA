@@ -1,0 +1,4 @@
+dataset,both_correct,corrected,lost,both_wrong
+kvasir,74,27,4,74
+msd_liver,0,5,1,17
+msd_hippocampus,46,0,0,0
